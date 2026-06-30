@@ -1,0 +1,21 @@
+{
+  "name": "Bhagavad Gita — Ask Krishna",
+  "short_name": "Gita Wisdom",
+  "description": "Ask your personal questions and receive Krishna's guidance from the Bhagavad Gita.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09070B",
+  "theme_color": "#09070B",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
